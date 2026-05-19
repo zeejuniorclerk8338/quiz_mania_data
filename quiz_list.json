@@ -1,0 +1,428 @@
+{
+    "categories": [
+        {
+            "id": "tech",
+            "name": "Technology",
+            "questions": [
+                {
+                    "question": "What does Flutter use as a programming language?",
+                    "options": [
+                        "Java",
+                        "Dart",
+                        "Python",
+                        "C++"
+                    ],
+                    "correctAnswerIndex": 1
+                },
+                {
+                    "question": "Who developed Android?",
+                    "options": [
+                        "Apple",
+                        "Google",
+                        "Microsoft",
+                        "Samsung"
+                    ],
+                    "correctAnswerIndex": 1
+                },
+                {
+                    "question": "What does CPU stand for?",
+                    "options": [
+                        "Central Process Unit",
+                        "Central Processing Unit",
+                        "Computer Personal Unit",
+                        "Central Power Unit"
+                    ],
+                    "correctAnswerIndex": 1
+                },
+                {
+                    "question": "Which company created Windows?",
+                    "options": [
+                        "Apple",
+                        "Google",
+                        "Microsoft",
+                        "Intel"
+                    ],
+                    "correctAnswerIndex": 2
+                },
+                {
+                    "question": "Which device is used to store data permanently?",
+                    "options": [
+                        "RAM",
+                        "Cache",
+                        "Hard Drive",
+                        "Register"
+                    ],
+                    "correctAnswerIndex": 2
+                },
+                {
+                    "question": "Which programming language is mainly used for web pages?",
+                    "options": [
+                        "HTML",
+                        "C#",
+                        "Swift",
+                        "Kotlin"
+                    ],
+                    "correctAnswerIndex": 0
+                },
+                {
+                    "question": "What is the brain of a computer?",
+                    "options": [
+                        "RAM",
+                        "Monitor",
+                        "CPU",
+                        "Keyboard"
+                    ],
+                    "correctAnswerIndex": 2
+                },
+                {
+                    "question": "Which company owns YouTube?",
+                    "options": [
+                        "Meta",
+                        "Netflix",
+                        "Google",
+                        "Amazon"
+                    ],
+                    "correctAnswerIndex": 2
+                },
+                {
+                    "question": "Which technology is used for wireless internet?",
+                    "options": [
+                        "Wi-Fi",
+                        "USB",
+                        "HDMI",
+                        "VGA"
+                    ],
+                    "correctAnswerIndex": 0
+                },
+                {
+                    "question": "Which mobile OS is developed by Apple?",
+                    "options": [
+                        "Android",
+                        "HarmonyOS",
+                        "iOS",
+                        "Windows"
+                    ],
+                    "correctAnswerIndex": 2
+                }
+            ]
+        },
+        {
+            "id": "math",
+            "name": "Math Quiz",
+            "questions": [
+                {
+                    "question": "What is 15 + 10?",
+                    "options": [
+                        "20",
+                        "25",
+                        "30",
+                        "35"
+                    ],
+                    "correctAnswerIndex": 1
+                },
+                {
+                    "question": "What is 12 × 8?",
+                    "options": [
+                        "96",
+                        "88",
+                        "108",
+                        "92"
+                    ],
+                    "correctAnswerIndex": 0
+                },
+                {
+                    "question": "What is the square root of 81?",
+                    "options": [
+                        "7",
+                        "8",
+                        "9",
+                        "10"
+                    ],
+                    "correctAnswerIndex": 2
+                },
+                {
+                    "question": "What is 100 ÷ 4?",
+                    "options": [
+                        "20",
+                        "25",
+                        "30",
+                        "40"
+                    ],
+                    "correctAnswerIndex": 1
+                },
+                {
+                    "question": "What is 9 × 9?",
+                    "options": [
+                        "72",
+                        "81",
+                        "99",
+                        "90"
+                    ],
+                    "correctAnswerIndex": 1
+                },
+                {
+                    "question": "What is 50 - 18?",
+                    "options": [
+                        "22",
+                        "28",
+                        "32",
+                        "38"
+                    ],
+                    "correctAnswerIndex": 2
+                },
+                {
+                    "question": "How many sides does a triangle have?",
+                    "options": [
+                        "2",
+                        "3",
+                        "4",
+                        "5"
+                    ],
+                    "correctAnswerIndex": 1
+                },
+                {
+                    "question": "What is 7 + 6 × 2?",
+                    "options": [
+                        "26",
+                        "19",
+                        "20",
+                        "24"
+                    ],
+                    "correctAnswerIndex": 1
+                },
+                {
+                    "question": "What is half of 200?",
+                    "options": [
+                        "50",
+                        "75",
+                        "100",
+                        "150"
+                    ],
+                    "correctAnswerIndex": 2
+                },
+                {
+                    "question": "What is 11 × 11?",
+                    "options": [
+                        "111",
+                        "121",
+                        "101",
+                        "131"
+                    ],
+                    "correctAnswerIndex": 1
+                }
+            ]
+        },
+        {
+            "id": "science",
+            "name": "Science",
+            "questions": [
+                {
+                    "question": "Which planet is known as the Red Planet?",
+                    "options": [
+                        "Earth",
+                        "Mars",
+                        "Venus",
+                        "Saturn"
+                    ],
+                    "correctAnswerIndex": 1
+                },
+                {
+                    "question": "What gas do plants absorb?",
+                    "options": [
+                        "Oxygen",
+                        "Hydrogen",
+                        "Carbon Dioxide",
+                        "Nitrogen"
+                    ],
+                    "correctAnswerIndex": 2
+                },
+                {
+                    "question": "What is the boiling point of water?",
+                    "options": [
+                        "50°C",
+                        "100°C",
+                        "150°C",
+                        "200°C"
+                    ],
+                    "correctAnswerIndex": 1
+                },
+                {
+                    "question": "Which organ pumps blood?",
+                    "options": [
+                        "Brain",
+                        "Liver",
+                        "Heart",
+                        "Kidney"
+                    ],
+                    "correctAnswerIndex": 2
+                },
+                {
+                    "question": "How many bones are in the human body?",
+                    "options": [
+                        "206",
+                        "300",
+                        "150",
+                        "250"
+                    ],
+                    "correctAnswerIndex": 0
+                },
+                {
+                    "question": "What is H2O?",
+                    "options": [
+                        "Salt",
+                        "Hydrogen",
+                        "Water",
+                        "Oxygen"
+                    ],
+                    "correctAnswerIndex": 2
+                },
+                {
+                    "question": "Which planet is closest to the Sun?",
+                    "options": [
+                        "Mercury",
+                        "Earth",
+                        "Mars",
+                        "Venus"
+                    ],
+                    "correctAnswerIndex": 0
+                },
+                {
+                    "question": "Which vitamin comes from sunlight?",
+                    "options": [
+                        "Vitamin A",
+                        "Vitamin B",
+                        "Vitamin C",
+                        "Vitamin D"
+                    ],
+                    "correctAnswerIndex": 3
+                },
+                {
+                    "question": "What force pulls objects toward Earth?",
+                    "options": [
+                        "Magnetism",
+                        "Friction",
+                        "Gravity",
+                        "Pressure"
+                    ],
+                    "correctAnswerIndex": 2
+                },
+                {
+                    "question": "Which animal is known as the king of the jungle?",
+                    "options": [
+                        "Tiger",
+                        "Lion",
+                        "Elephant",
+                        "Bear"
+                    ],
+                    "correctAnswerIndex": 1
+                }
+            ]
+        },
+        {
+            "id": "gk",
+            "name": "General Knowledge",
+            "questions": [
+                {
+                    "question": "What is the capital of Pakistan?",
+                    "options": [
+                        "Lahore",
+                        "Karachi",
+                        "Islamabad",
+                        "Peshawar"
+                    ],
+                    "correctAnswerIndex": 2
+                },
+                {
+                    "question": "Which is the largest ocean?",
+                    "options": [
+                        "Indian",
+                        "Atlantic",
+                        "Pacific",
+                        "Arctic"
+                    ],
+                    "correctAnswerIndex": 2
+                },
+                {
+                    "question": "How many days are there in a week?",
+                    "options": [
+                        "5",
+                        "6",
+                        "7",
+                        "8"
+                    ],
+                    "correctAnswerIndex": 2
+                },
+                {
+                    "question": "Which country is famous for the Eiffel Tower?",
+                    "options": [
+                        "Italy",
+                        "France",
+                        "Germany",
+                        "Spain"
+                    ],
+                    "correctAnswerIndex": 1
+                },
+                {
+                    "question": "Which is the national animal of Pakistan?",
+                    "options": [
+                        "Tiger",
+                        "Markhor",
+                        "Lion",
+                        "Deer"
+                    ],
+                    "correctAnswerIndex": 1
+                },
+                {
+                    "question": "How many continents are there?",
+                    "options": [
+                        "5",
+                        "6",
+                        "7",
+                        "8"
+                    ],
+                    "correctAnswerIndex": 2
+                },
+                {
+                    "question": "Which is the largest country by area?",
+                    "options": [
+                        "USA",
+                        "China",
+                        "Russia",
+                        "Canada"
+                    ],
+                    "correctAnswerIndex": 2
+                },
+                {
+                    "question": "What currency is used in Pakistan?",
+                    "options": [
+                        "Rupee",
+                        "Dollar",
+                        "Riyal",
+                        "Euro"
+                    ],
+                    "correctAnswerIndex": 0
+                },
+                {
+                    "question": "Which language is mainly spoken in Brazil?",
+                    "options": [
+                        "Spanish",
+                        "English",
+                        "Portuguese",
+                        "French"
+                    ],
+                    "correctAnswerIndex": 2
+                },
+                {
+                    "question": "Which desert is the largest in the world?",
+                    "options": [
+                        "Sahara",
+                        "Thar",
+                        "Gobi",
+                        "Arabian"
+                    ],
+                    "correctAnswerIndex": 0
+                }
+            ]
+        }
+    ]
+}
